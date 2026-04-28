@@ -1,0 +1,21 @@
+item_id,session,room,equipment,quantity,status,owner,notes
+AV-01,Welcome & Framing (9:00),Main Hall,Lavalier mic,1,CONFIRMED,Encore,Monica Reyes
+AV-02,CEO Strategic Update (9:15),Main Hall,Lavalier mic,1,CONFIRMED,Encore,Brad Garlinghouse - primary
+AV-03,CEO Strategic Update (9:15),Main Hall,Handheld mic (backup),1,CONFIRMED,Encore,backup for primary
+AV-04,CEO Strategic Update (9:15),Main Hall,Runner mics for Q&A,2,CONFIRMED,Encore,2x audience runners
+AV-05,Product & GTM Roadmap (10:45),Main Hall,Lavalier mics,2,CONFIRMED,Encore,Stu Alderoty + Devraj Varadhan
+AV-06,Product & GTM Roadmap (10:45),Main Hall,Runner mics for Q&A,2,CONFIRMED,Encore,reuse from AV-04
+AV-07,Lunch & Roundtables (12:00),Main Hall,Wireless mic (host table),1,CONFIRMED,Encore,for any announcements
+AV-08,Breakout A - People & Org (1:15),Breakout A,Lavalier mic,1,CONFIRMED,Encore,Monica Reyes
+AV-09,Breakout A - People & Org (1:15),Breakout A,Whiteboards,4,CONFIRMED,Venue,The Pearl SF providing
+AV-10,Breakout B - Capital (1:15),Breakout B,Lavalier mic,1,CONFIRMED,Encore,Marcus Chen
+AV-11,Breakout B - Capital (1:15),Breakout B,Whiteboards,4,CONFIRMED,Venue,The Pearl SF providing
+AV-12,Cross-Functional Working Session (2:45),Main Hall,Wireless mic (facilitator),1,CONFIRMED,Encore,Monica Reyes
+AV-13,Cross-Functional Working Session (2:45),Main Hall,Runner mics for readouts,4,PENDING,Encore,Need to confirm 4 (we have 4 in inventory but 2 are reused from morning - timing tight)
+AV-14,CEO Closing (4:00),Main Hall,Lavalier mic,1,CONFIRMED,Encore,Brad Garlinghouse
+AV-15,Reception (4:30),Rooftop,Background music system,1,CONFIRMED,Encore,Spotify playlist from Ashley
+AV-16,All sessions,Main Hall,Confidence monitor,1,CONFIRMED,Encore,1x confirmed
+AV-17,All sessions,Breakout A,Confidence monitor,1,CONFIRMED,Encore,1x confirmed
+AV-18,All sessions,Breakout B,Confidence monitor,1,CONFIRMED,Encore,1x confirmed
+AV-19,All sessions,All rooms,Presenter clickers,3,CONFIRMED,Encore,1 per room
+AV-20,All sessions,All rooms,Slide projection / screens,3,CONFIRMED,Encore + Venue,1 per room

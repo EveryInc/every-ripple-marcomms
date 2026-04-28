@@ -1,0 +1,89 @@
+{
+  "launch": {
+    "name": "Rail Mexico Corridor Expansion",
+    "product_line": "Rail",
+    "launch_date": "2026-05-05",
+    "embargo_lift": "2026-05-05T08:00:00-05:00",
+    "launch_type": "regional expansion + new banking partner",
+    "comms_lead": "Amy Dunn",
+    "exec_sponsor": "Stacey Ngo (VP, Comms)",
+    "product_lead": "Diego Marquez (Sr. PM, Rail LATAM)",
+    "summary": "Rail expands stablecoin settlement corridor to Mexico (USD <> MXN) with launch partner Banorte. Second LATAM market after Brazil. Targets remittance and SMB cross-border use cases."
+  },
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "Banorte integration go-live",
+      "owner": "Diego Marquez",
+      "status": "Green",
+      "due": "2026-05-02",
+      "notes": "On track. Final UAT closes 4/30."
+    },
+    {
+      "id": "M2",
+      "name": "Draft press release v3 reviewed by Legal",
+      "owner": "Amy Dunn",
+      "status": "Yellow",
+      "due": "2026-04-29",
+      "notes": "Legal returned v2 with edits to the 'first stablecoin corridor for Mexican SMBs' claim. Need to either soften or get evidence. Blocking final draft."
+    },
+    {
+      "id": "M3",
+      "name": "Banorte co-marketing assets approved",
+      "owner": "Amy Dunn",
+      "status": "Yellow",
+      "due": "2026-04-30",
+      "notes": "Banorte comms team has not signed off on shared press release language. Last response was 4/24."
+    },
+    {
+      "id": "M4",
+      "name": "Analyst pre-briefings (Forrester, Aite-Novarica)",
+      "owner": "Amy Dunn",
+      "status": "Green",
+      "due": "2026-04-23",
+      "notes": "Done. See analyst-prebrief-notes.md for follow-ups required."
+    },
+    {
+      "id": "M5",
+      "name": "Tier-1 press pre-briefings under embargo",
+      "owner": "Amy Dunn",
+      "status": "Yellow",
+      "due": "2026-05-01",
+      "notes": "Bloomberg confirmed. CoinDesk confirmed. The Block requested but no response. TechCrunch passed (covering Stripe stablecoin story instead — see press-coverage-tracker.csv)."
+    },
+    {
+      "id": "M6",
+      "name": "Exec quote from Stacey approved",
+      "owner": "Amy Dunn",
+      "status": "Red",
+      "due": "2026-04-28",
+      "notes": "Quote v1 sent to Stacey 4/22, no response. Quote should address the differentiation question raised in Forrester pre-brief (see analyst-prebrief-notes.md)."
+    },
+    {
+      "id": "M7",
+      "name": "Social launch assets finalized",
+      "owner": "Brand team",
+      "status": "Green",
+      "due": "2026-05-03",
+      "notes": "Visuals approved. Captions in review."
+    },
+    {
+      "id": "M8",
+      "name": "Customer reference (Banorte SMB pilot customer)",
+      "owner": "Diego Marquez",
+      "status": "Yellow",
+      "due": "2026-05-01",
+      "notes": "Pilot customer (a textile exporter in Guadalajara) verbally agreed to be quoted, but their Legal hasn't returned the consent form. Backup option: anonymized pilot data."
+    }
+  ],
+  "draft_assets": {
+    "press_release_version": "v2 (v3 pending Legal)",
+    "press_release_headline_draft": "Ripple's Rail Expands to Mexico, Powering the First Direct USD-to-MXN Stablecoin Settlement Corridor for SMBs",
+    "key_messages": [
+      "Rail brings instant, low-cost stablecoin settlement to the US-Mexico corridor",
+      "Banorte partnership enables direct fiat on/off-ramps for Mexican businesses",
+      "Targets the $63B annual US-Mexico SMB cross-border payments market",
+      "Builds on Rail's Brazil launch in Q4 2025"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+event,account,contact_name,contact_title,target_meeting_type,status,owner,priority,notes
+Sibos,Deutsche Bank,M. Reinhardt,Head of Cross-Border Payments,Booth meeting + VIP dinner,Pending response,BD-EMEA,Tier 1,On VIP dinner list; no slot confirmed
+Sibos,HSBC,A. Tan,MD FX & Payments,Booth meeting,Confirmed,BD-EMEA,Tier 1,Wednesday 11am at booth
+Sibos,Standard Chartered,P. Mehra,Global Head Transaction Banking,VIP dinner only,Pending response,BD-EMEA,Tier 1,Invited to dinner; no RSVP
+Sibos,BNP Paribas,L. Dupont,Head of Digital Assets,Booth meeting,Pending response,BD-EMEA,Tier 1,Outreach 4/22 — no reply
+Sibos,Santander,J. Ortiz,Head of Payments Innovation,Booth meeting,Pending response,BD-EMEA,Tier 2,No reply
+Sibos,UBS,K. Brunner,Director Digital Assets,Booth meeting,Pending response,BD-EMEA,Tier 2,No reply
+Sibos,ING,T. de Vries,Head of Wholesale Banking Tech,Booth meeting,Pending response,BD-EMEA,Tier 2,No reply
+Sibos,Lloyds,R. McAllister,Director Transaction Banking,Booth meeting,Confirmed,BD-EMEA,Tier 2,Tuesday 2pm at booth
+Sibos,Commerzbank,F. Werner,Head of Payments Strategy,VIP dinner only,Confirmed,BD-EMEA,Tier 2,Confirmed dinner
+Sibos,DBS,S. Lim,Head of Institutional Banking Tech,Booth meeting + VIP dinner,Confirmed,BD-EMEA,Tier 1,Tuesday 4pm + dinner
+Money 20/20,JPMorgan,C. Walsh,Head of Onyx Strategy,Booth meeting,Confirmed,BD-Americas,Tier 1,Wednesday 10am
+Money 20/20,Visa,N. Patel,VP Crypto Solutions,Booth meeting,Confirmed,BD-Americas,Tier 1,Tuesday 3pm
+Money 20/20,Mastercard,E. Brooks,SVP Digital Assets,Booth meeting + VIP dinner,Confirmed,BD-Americas,Tier 1,Tuesday + dinner
+Money 20/20,PayPal,M. Iyer,VP Payments Infra,Booth meeting,Confirmed,BD-Americas,Tier 2,Wednesday 1pm
+Money 20/20,Stripe,H. Okafor,Head of Crypto,Booth meeting,Pending response,BD-Americas,Tier 2,Outreach in flight
+Money 20/20,Block,V. Ramirez,Director Payments,VIP dinner only,Confirmed,BD-Americas,Tier 2,Confirmed dinner
+Consensus,Coinbase,Z. Kowalski,Head of Institutional Sales,Booth meeting,Confirmed,BD-Americas,Tier 1,Thursday 2pm
+Consensus,Galaxy Digital,D. Marchetti,MD Trading,Booth meeting,Confirmed,BD-Americas,Tier 1,Wednesday 11am
+Consensus,Anchorage Digital,B. Ng,VP BD,Booth meeting,Confirmed,BD-Americas,Tier 2,Confirmed
+Swell,Bank of America,S. Greaves,Head of Treasury Innovation,VIP dinner + 1:1 with CEO,Confirmed,BD-Strategic,Tier 1,Confirmed Oct 15
+Swell,SBI Holdings,Y. Fujimoto,Director Strategic Investments,VIP dinner + 1:1 with CEO,Confirmed,BD-Strategic,Tier 1,Confirmed Oct 15
+Swell,Tranglo,M. Halim,CEO,Customer roundtable,Confirmed,BD-APAC,Tier 1,Confirmed

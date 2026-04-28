@@ -1,0 +1,13 @@
+channel,theme,sentiment,count_mentions,trend_vs_last_week,sample_question
+#london,Layoff rumors in EMEA comms team,negative,47,up 180%,"Are the rumors about EMEA restructuring true? Why aren't we hearing anything official?"
+#general,Compensation bands and review cycle,negative,38,up 60%,"When are we getting clarity on the new comp bands? Q1 review felt arbitrary."
+#general,Q2 OKRs unclear,neutral,29,up 40%,"Has anyone seen Q2 OKRs? My manager doesn't know either."
+#announcements,Excitement about Ripple Treasury,positive,52,up 220%,"Saw the Treasury beta numbers — are we going GA soon? This is huge."
+#singapore,APAC hiring timeline,neutral,18,up 25%,"Is the Singapore office actually growing or are we just talking about it?"
+#engineering,XRPL grants program details,positive,22,new theme,"Heard Schwartz mention developer grants — when do we hear specifics?"
+#nyc,Return to office expectations,negative,31,up 15%,"What's the actual RTO policy? My manager says one thing, the handbook says another."
+#general,New CFO speculation,neutral,14,up 100%,"Any word on who the new CFO is? Hope they prioritize transparency."
+#engineering,Platform migration timeline slipping,negative,19,up 30%,"The migration was supposed to wrap Q1. What's actually going on?"
+#london,UK regulatory environment post-FCA,neutral,12,steady,"How does the new FCA guidance affect our London roadmap?"
+#general,All-hands feels too polished / scripted,negative,16,new theme,"All-hands lately feels like a press release. Can we get real Q&A back?"
+#random,Office snacks in NYC,neutral,8,steady,"Bring back the cold brew tap please"

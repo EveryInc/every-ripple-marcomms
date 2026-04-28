@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "event": "Swell 2026",
+      "speakers": [
+        { "name": "Ripple CEO", "status": "Confirmed", "topic": "Opening Keynote", "travel_confirmed": true },
+        { "name": "External - Central Bank Governor (LATAM)", "status": "Invited", "topic": "CBDC Fireside", "travel_confirmed": false },
+        { "name": "External - Tier 1 Bank Head of Digital Assets", "status": "Verbal Yes", "topic": "Institutional Adoption Panel", "travel_confirmed": false },
+        { "name": "Ripple Head of Payments", "status": "Confirmed", "topic": "Cross-Border Roadmap", "travel_confirmed": true },
+        { "name": "External - Stablecoin Issuer CEO", "status": "Negotiating", "topic": "Stablecoin Rails", "travel_confirmed": false }
+      ]
+    },
+    {
+      "event": "APAC Summit Singapore",
+      "speakers": [
+        { "name": "Ripple APAC MD", "status": "Confirmed", "topic": "APAC Outlook", "travel_confirmed": true },
+        { "name": "External - DBS Head of Innovation", "status": "Confirmed", "topic": "Sponsor Keynote", "travel_confirmed": true },
+        { "name": "External - Singapore Neobank COO", "status": "Confirmed", "topic": "Operator Panel", "travel_confirmed": true },
+        { "name": "External - Tokyo Fintech Fund Partner", "status": "Verbal Yes", "topic": "Investor Panel", "travel_confirmed": false }
+      ]
+    },
+    {
+      "event": "EMEA Summit London",
+      "speakers": [
+        { "name": "Ripple EMEA MD", "status": "Confirmed", "topic": "EMEA Outlook", "travel_confirmed": true },
+        { "name": "External - Santander Head of Payments", "status": "Pending", "topic": "Sponsor Keynote", "travel_confirmed": false },
+        { "name": "External - European Tier 1 Bank Head of Innovation", "status": "Confirmed", "topic": "Bank Panel", "travel_confirmed": true },
+        { "name": "External - Swiss Private Bank Head of Liquidity", "status": "Invited", "topic": "Wealth Panel", "travel_confirmed": false }
+      ]
+    },
+    {
+      "event": "Money 20/20 Las Vegas Sponsorship",
+      "speakers": [
+        { "name": "Ripple Head of US Sales", "status": "Confirmed", "topic": "Booth Stage Talk", "travel_confirmed": true },
+        { "name": "External - JPMorgan Onyx Lead", "status": "Negotiating", "topic": "Co-host Stage Conversation", "travel_confirmed": false }
+      ]
+    },
+    {
+      "event": "Sibos Frankfurt Sponsorship",
+      "speakers": [
+        { "name": "Ripple Head of EMEA Banking", "status": "Confirmed", "topic": "Booth Stage Talk", "travel_confirmed": true },
+        { "name": "External - Nordic Bank CTO", "status": "Pending", "topic": "Tech Panel", "travel_confirmed": false }
+      ]
+    },
+    {
+      "event": "Consensus Austin Sponsorship",
+      "speakers": [
+        { "name": "Ripple Crypto Lead", "status": "Confirmed", "topic": "Speaking Slot", "travel_confirmed": true },
+        { "name": "External - Coinbase Institutional Lead", "status": "Verbal Yes", "topic": "Co-presented Slot", "travel_confirmed": false }
+      ]
+    }
+  ]
+}

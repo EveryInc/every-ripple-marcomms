@@ -1,0 +1,29 @@
+lead_id,account,lead_status,sla_first_touch_hrs,mql_to_sql_date,sao_date,opp_id,opp_stage,opp_amount_usd,opp_owner,sdr_owner,notes
+MA-20418,Northbrook Industries,SQL,18,2026-04-17,2026-04-22,OPP-3091,Discovery,185000,Alex Renn (AE),Brooke Halvorsen,Multi-stakeholder; Treasury + FP&A engaged
+MA-20419,Northbrook Industries,SQL,22,2026-04-18,2026-04-22,OPP-3091,Discovery,185000,Alex Renn (AE),Brooke Halvorsen,Linked to OPP-3091
+MA-20420,Northbrook Industries,Working,36,,,,,,Brooke Halvorsen,Junior contact; warming
+MA-20421,Carlton Pacific Logistics,SQL,28,2026-04-17,,,,Discovery,,Tomas Vega,Asst treasurer; awaiting next meeting
+MA-20422,Meridian Energy Partners,SQL,12,2026-04-18,2026-04-21,OPP-3094,Discovery,240000,Priya Shah (AE),Tomas Vega,Treasurer engaged direct from event
+MA-20423,Vanderhall Industries,Disqualified,40,,,,,,Brooke Halvorsen,FP&A title - not buyer
+MA-20424,Pinegrove Holdings,Working,30,,,,,,Tomas Vega,Mid-market; researching
+MA-20425,Northbrook Industries,SQL,16,2026-04-21,,,,Discovery,,Brooke Halvorsen,3rd contact at Northbrook this month
+MA-20426,Hartwell Foods,Working,68,,,,,,Tomas Vega,SLA missed - SDR PTO 4/19-4/22
+MA-20427,Carlton Pacific Logistics,SQL,20,2026-04-22,2026-04-25,OPP-3097,Qualification,310000,Alex Renn (AE),Tomas Vega,Director-level; strong fit
+MA-20428,Quaystone Pharma,Working,32,,,,,,Brooke Halvorsen,Junior; nurturing
+MA-20429,Meridian Energy Partners,SQL,14,2026-04-23,2026-04-26,OPP-3094,Discovery,240000,Priya Shah (AE),Tomas Vega,SVP Finance - decision maker; linked to OPP-3094
+MA-20430,Brixton Retail Group,Working,44,,,,,,Brooke Halvorsen,Missing UTM - flagged for routing review
+MA-20431,Hartwell Foods,Working,72,,,,,,Tomas Vega,SLA missed - SDR PTO
+MA-20432,Carlton Pacific Logistics,SQL,18,2026-04-24,,,,Discovery,,Tomas Vega,Treasurer - decision maker
+MA-20433,Vanderhall Industries,Working,28,,,,,,Brooke Halvorsen,VP Treasury - upgrade from disqualified previous
+MA-20434,Northbrook Industries,Working,24,,,,,,Brooke Halvorsen,4th contact at Northbrook
+MA-20435,Pinegrove Holdings,Working,30,,,,,,Tomas Vega,Junior; warming
+MA-20436,Quaystone Pharma,Working,38,,,,,,Brooke Halvorsen,Treasurer - upgrade from junior contact
+MA-20437,Brixton Retail Group,Working,46,,,,,,Brooke Halvorsen,Missing UTM - flagged
+MA-20438,Greyfield Auto Group,Working,32,,,,,,Tomas Vega,New logo
+MA-20439,Meridian Energy Partners,SQL,12,2026-04-27,,,,Qualification,,Tomas Vega,3rd Meridian contact this period
+MA-20440,Hartwell Foods,Working,80,,,,,,Tomas Vega,SLA missed - SDR PTO
+MA-20441,Carlton Pacific Logistics,Working,22,,,,,,Tomas Vega,Treasury manager - 4th Carlton contact
+MA-20442,Greyfield Auto Group,Working,34,,,,,,Tomas Vega,Researching stage
+MA-20399,Ashby Building Materials,No CRM Record,,,,,,,,Orphan MQL - no record found
+MA-20402,Ashby Building Materials,No CRM Record,,,,,,,,Orphan MQL - no record found
+MA-20407,Crestwood Insurance,No CRM Record,,,,,,,,Orphan MQL - no record found

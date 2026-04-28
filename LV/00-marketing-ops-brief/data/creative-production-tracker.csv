@@ -1,0 +1,16 @@
+project_id,project,discipline,type,owner,status,due_date,assets_complete_pct,blocker
+CP-101,XRPL Institutional Launch Hero Video,Video & Photo,video,Marcus Reyes,Red,2026-05-12,55,Awaiting legal review on stablecoin claims — 9 days outstanding
+CP-102,Swell 2026 Visual Identity System,Brand Design,brand_system,Priya Anand,Amber,2026-05-30,70,Design lead OOO; needs VP sign-off on color direction
+CP-103,Ripple Treasury Launch Landing Page,Brand Design,web,Jordan Kim,Green,2026-05-20,80,
+CP-104,Q2 Investor Brief Microsite,Content,web,Devon Marsh,Amber,2026-05-08,60,Copy stuck in 3rd revision with comms — scope creep
+CP-105,APAC Partner Spotlight Video Series (3 ep),Video & Photo,video,Marcus Reyes,Red,2026-05-15,30,Production crew double-booked with Swell shoot
+CP-106,Brand Campaign Manifesto Print,Brand Design,print,Priya Anand,Green,2026-06-01,90,
+CP-107,XRPL Developer Advocacy Content Hub,Content,web,Devon Marsh,Amber,2026-05-22,45,Content strategy unresolved — product wants tutorials; brand wants narrative
+CP-108,Treasury Launch Social Toolkit,Brand Design,social,Jordan Kim,Green,2026-05-18,75,
+CP-109,Swell Conference Stage Design,Brand Design,event,Priya Anand,Red,2026-06-10,40,Vendor RFP delayed 2 weeks; budget approval pending
+CP-110,EMEA Regulatory Explainer Video,Video & Photo,video,Marcus Reyes,Amber,2026-05-25,50,Subject matter expert availability — 3 reschedules
+CP-111,Internal Brand Guidelines Refresh,Brand Design,brand_system,Priya Anand,Amber,2026-06-15,35,Deprioritized for Swell; Lauren to confirm
+CP-112,Q2 Earnings Comms Package,Content,print,Devon Marsh,Green,2026-05-05,85,
+CP-113,Customer Story: APAC Bank Pilot,Content,case_study,Devon Marsh,Red,2026-05-10,25,Customer legal won't approve named quote
+CP-114,Ripple Photography Library Expansion,Video & Photo,photo,Marcus Reyes,Amber,2026-06-30,20,Backlog — owner at 130% capacity
+CP-115,Cross-functional Campaign PMO Dashboard,PMO,internal_tool,Sasha Lin,Green,2026-05-08,90,

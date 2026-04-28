@@ -1,0 +1,95 @@
+{
+  "week_of": "2026-04-21",
+  "meetings": [
+    {
+      "id": "gr-2026-04-21-01",
+      "date": "2026-04-21",
+      "jurisdiction": "US",
+      "meeting": "SEC Division of Trading and Markets staff briefing",
+      "ripple_attendees": ["Travis Arthur", "Susan Hendrick (notes only)", "Outside counsel"],
+      "counterpart": "SEC TM staff (3)",
+      "topic": "Custody rule amendments — informal feedback session",
+      "asks_from_staff": [
+        "Industry views on qualified custodian definition for digital assets",
+        "Operational impact of proposed daily reconciliation cadence"
+      ],
+      "ripple_followups": [
+        "Submit written feedback by comment deadline (May 22)",
+        "Provide anonymized operational data on reconciliation workflows"
+      ],
+      "notes": "Staff signaled openness to comment-period engagement. Tone constructive."
+    },
+    {
+      "id": "gr-2026-04-22-01",
+      "date": "2026-04-22",
+      "jurisdiction": "EU",
+      "meeting": "ESMA technical staff call on MiCA Phase 2 implementation",
+      "ripple_attendees": ["EU Policy lead", "Stablecoin product lead"],
+      "counterpart": "ESMA technical staff",
+      "topic": "Reserve attestation cadence and disclosure templates",
+      "asks_from_staff": [
+        "Confirmation that daily attestations are operationally feasible at Ripple's volumes",
+        "Sample disclosure template feedback by May 15"
+      ],
+      "ripple_followups": [
+        "Send template feedback (May 15)",
+        "Coordinate with Legal on whether attestation cadence requires customer-facing FAQ update"
+      ],
+      "notes": "Staff non-committal on enforcement posture. Phase 2 timeline holding."
+    },
+    {
+      "id": "gr-2026-04-23-01",
+      "date": "2026-04-23",
+      "jurisdiction": "Singapore",
+      "meeting": "MAS bilateral on Project Guardian tokenized fund pilot",
+      "ripple_attendees": ["APAC Policy lead", "Payments product lead"],
+      "counterpart": "MAS Capital Markets Group",
+      "topic": "Settlement rails for tokenized money market fund distribution",
+      "asks_from_staff": [
+        "Whether Ripple Payments could participate in a settlement leg of the pilot",
+        "Operational view on cross-border on-chain settlement timing"
+      ],
+      "ripple_followups": [
+        "Send written response on pilot participation interest by May 5",
+        "Loop in Comms on any public-facing announcement timing"
+      ],
+      "notes": "MAS receptive. Possible joint announcement in Q3 if pilot proceeds."
+    },
+    {
+      "id": "gr-2026-04-24-01",
+      "date": "2026-04-24",
+      "jurisdiction": "UK",
+      "meeting": "HMT/FCA roundtable on systemic stablecoin regime",
+      "ripple_attendees": ["UK Policy lead"],
+      "counterpart": "HMT, FCA, BoE observers",
+      "topic": "Systemic designation thresholds and supervisory coordination",
+      "asks_from_staff": [
+        "Industry views on threshold metrics (transaction volume vs. circulation)",
+        "Cross-border supervisory coordination expectations"
+      ],
+      "ripple_followups": [
+        "Submit written views by May 30",
+        "Align UK position with EU position before submission"
+      ],
+      "notes": "Timeline slipped to H2 2026. FT and Politico likely to cover."
+    },
+    {
+      "id": "gr-2026-04-25-01",
+      "date": "2026-04-25",
+      "jurisdiction": "Japan",
+      "meeting": "FSA staff coffee — informal",
+      "ripple_attendees": ["Japan Policy lead"],
+      "counterpart": "FSA Planning and Coordination Bureau staff",
+      "topic": "Working group note on foreign stablecoin treatment under PSA",
+      "asks_from_staff": [
+        "Industry views on B2B carve-out scope",
+        "Operational data on cross-border B2B stablecoin volumes"
+      ],
+      "ripple_followups": [
+        "Provide informal data sketch by mid-May",
+        "Coordinate with comms before any public statement on FSA direction"
+      ],
+      "notes": "Early-stage. No formal rulemaking yet. Nikkei reporter already inquiring."
+    }
+  ]
+}

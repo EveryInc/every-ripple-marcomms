@@ -1,0 +1,14 @@
+request_id,request_name,requester,type,status,due_date,designer,linked_project,notes
+DQ-1042,Swell 2026 Hero Video,Priya Raman,Motion,Blocked,2026-05-08,Jules Kim,Swell 2026 Pre-Event Campaign,Contractor on PTO until 5/2
+DQ-1043,XRPL Newsletter Header,Marco DeLuca,Static,In Review,2026-04-30,Sam Wei,XRPL Developer Newsletter Q2,
+DQ-1044,Banco Sur Customer Story PDF,Priya Raman,Layout,On Hold,2026-05-09,Sam Wei,Ripple Treasury Customer Story - Banco Sur,Waiting on customer logos and quotes
+DQ-1045,Brand Refresh - Web Component Library,Lena Okafor,System,In Progress,2026-06-01,Jules Kim,Brand Refresh Phase 2 Rollout,
+DQ-1046,APAC Site Localized Imagery,Hiroshi Tanaka,Static,Not Started,2026-05-18,Sam Wei,APAC Regional Site Localization,Waiting on translated copy
+DQ-1047,EMEA Webinar Series Templates,Aoife Brennan,Template,In Progress,2026-05-12,Diego Marin,EMEA Stablecoin Webinar Series,
+DQ-1048,Custody Sales Deck Refresh,Marco DeLuca,Layout,In Progress,2026-05-06,Diego Marin,Ripple Custody Sales Enablement Kit,
+DQ-1049,Town Hall Deck Visual System,Lena Okafor,Layout,In Review,2026-04-30,Jules Kim,Internal Comms Town Hall Deck,
+DQ-1050,Analyst Briefing Charts,Marco DeLuca,Data Viz,Not Started,2026-05-10,Diego Marin,Q2 Analyst Briefing Materials,Waiting on data from Finance
+DQ-1051,RippleX Booth Backdrop and Collateral,Priya Raman,Print,In Progress,2026-06-05,Sam Wei,RippleX Dev Conference Booth Materials,
+DQ-1052,LATAM Co-Marketing Templates,Hiroshi Tanaka,Template,In Progress,2026-05-25,Diego Marin,LATAM Partner Co-Marketing Toolkit,
+DQ-1053,Brand Voice Guidelines v3 PDF,Lena Okafor,Layout,Not Started,2026-05-15,Jules Kim,Brand Voice Guidelines v3,Waiting on copy approval
+DQ-1054,Ripple Treasury Q2 One-Pager,Priya Raman,Static,Not Started,2026-05-04,Sam Wei,,Ad-hoc request from sales

@@ -1,0 +1,87 @@
+{
+  "speaking_commitments": [
+    {
+      "exec": "CEO",
+      "exec_name": "B. Garlinghouse",
+      "ea_contact": "ea-ceo@ripple.example",
+      "event": "Swell",
+      "session_type": "Keynote (opening)",
+      "session_title": "TBD — pending Q3 strategy lock",
+      "session_date": "2026-10-14",
+      "city": "Singapore",
+      "run_of_show_locked": false,
+      "prep_status": "Not Started",
+      "rehearsal_scheduled": false,
+      "notes": "Theme decision needed by 8/15 to leave 8 weeks of prep"
+    },
+    {
+      "exec": "CFO",
+      "exec_name": "J. Schwartz",
+      "ea_contact": "ea-cfo@ripple.example",
+      "event": "Sibos",
+      "session_type": "Keynote",
+      "session_title": "Stablecoin Rails for Cross-Border Settlement",
+      "session_date": "2026-05-13",
+      "city": "Frankfurt",
+      "run_of_show_locked": false,
+      "prep_status": "Draft outline only",
+      "rehearsal_scheduled": false,
+      "notes": "10 days out; no run-of-show, no slides, no rehearsal booked"
+    },
+    {
+      "exec": "CFO",
+      "exec_name": "J. Schwartz",
+      "ea_contact": "ea-cfo@ripple.example",
+      "event": "Money 20/20",
+      "session_type": "Panel",
+      "session_title": "The Stablecoin Settlement Layer",
+      "session_date": "2026-06-04",
+      "city": "Las Vegas",
+      "run_of_show_locked": false,
+      "prep_status": "Topic in flux",
+      "rehearsal_scheduled": false,
+      "notes": "Same speaker as Sibos keynote 3 weeks earlier — calendar collision risk"
+    },
+    {
+      "exec": "CTO",
+      "exec_name": "D. Schwartz",
+      "ea_contact": "ea-cto@ripple.example",
+      "event": "Consensus",
+      "session_type": "Fireside chat",
+      "session_title": "XRPL Roadmap and the Next 18 Months",
+      "session_date": "2026-05-21",
+      "city": "Toronto",
+      "run_of_show_locked": true,
+      "prep_status": "Talking points locked, rehearsal done",
+      "rehearsal_scheduled": true,
+      "notes": "Ready to ship"
+    },
+    {
+      "exec": "SVP Marketing",
+      "exec_name": "K. Hollars",
+      "ea_contact": "ea-svpmkt@ripple.example",
+      "event": "Money 20/20",
+      "session_type": "Panel",
+      "session_title": "Crypto Marketing in a Post-ETF World",
+      "session_date": "2026-06-03",
+      "city": "Las Vegas",
+      "run_of_show_locked": true,
+      "prep_status": "Talking points drafted",
+      "rehearsal_scheduled": true,
+      "notes": "Light prep needed; ready"
+    },
+    {
+      "exec": "CEO",
+      "exec_name": "B. Garlinghouse",
+      "ea_contact": "ea-ceo@ripple.example",
+      "event": "Sibos",
+      "session_type": "Press roundtable (private)",
+      "session_date": "2026-05-12",
+      "city": "Frankfurt",
+      "run_of_show_locked": false,
+      "prep_status": "Briefing doc not started",
+      "rehearsal_scheduled": false,
+      "notes": "Comms team owns brief; not delivered"
+    }
+  ]
+}

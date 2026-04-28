@@ -1,0 +1,42 @@
+{
+  "trips": [
+    {
+      "principal": "Kiersten Hollars",
+      "trip": "NYC — agency offsite + media dinners",
+      "dates": {"depart": "2026-04-30", "return": "2026-05-02"},
+      "segments": [
+        {"type": "flight", "carrier": "United", "from": "SFO", "to": "JFK", "date": "2026-04-30", "time": "07:00", "status": "confirmed"},
+        {"type": "hotel", "name": "The Greenwich Hotel", "checkin": "2026-04-30", "checkout": "2026-05-02", "status": "confirmed"},
+        {"type": "ground", "vendor": "Carey", "date": "2026-04-30", "status": "missing — no pickup confirmation yet"},
+        {"type": "flight", "carrier": "United", "from": "JFK", "to": "SFO", "date": "2026-05-02", "time": "16:30", "status": "confirmed"}
+      ],
+      "notes": "Overlaps with Lara in NYC on 04-30. Agency dinner Wed night — venue TBD."
+    },
+    {
+      "principal": "Mariel Kelley",
+      "trip": "NYC — board prep + comp committee",
+      "dates": {"depart": "2026-05-04", "return": "2026-05-06"},
+      "segments": [
+        {"type": "flight", "carrier": "Delta", "from": "SFO", "to": "JFK", "date": "2026-05-04", "time": "06:30", "status": "confirmed"},
+        {"type": "hotel", "name": "Park Hyatt NYC", "checkin": "2026-05-04", "checkout": "2026-05-06", "status": "confirmed"},
+        {"type": "ground", "vendor": "Blacklane", "date": "2026-05-04", "status": "confirmed"},
+        {"type": "flight", "carrier": "Delta", "from": "JFK", "to": "SFO", "date": "2026-05-06", "time": "18:00", "status": "confirmed"}
+      ],
+      "notes": "Board meeting Tuesday May 5. Comp committee Monday afternoon."
+    },
+    {
+      "principal": "Lara Owen",
+      "trip": "NYC office tour + London lease close",
+      "dates": {"depart": "2026-04-29", "return": "2026-05-04"},
+      "segments": [
+        {"type": "flight", "carrier": "JetBlue", "from": "SFO", "to": "JFK", "date": "2026-04-29", "time": "08:15", "status": "confirmed"},
+        {"type": "hotel", "name": "1 Hotel Brooklyn Bridge", "checkin": "2026-04-29", "checkout": "2026-04-30", "status": "confirmed"},
+        {"type": "flight", "carrier": "British Airways", "from": "JFK", "to": "LHR", "date": "2026-04-30", "time": "21:00", "status": "confirmed"},
+        {"type": "hotel", "name": "Connaught (UNAVAILABLE — alt pending)", "checkin": "2026-05-01", "checkout": "2026-05-03", "status": "AT RISK — needs alternative confirmed"},
+        {"type": "ground", "vendor": "Addison Lee", "date": "2026-05-01", "status": "pending"},
+        {"type": "flight", "carrier": "British Airways", "from": "LHR", "to": "SFO", "date": "2026-05-04", "time": "11:00", "status": "confirmed"}
+      ],
+      "notes": "London hotel issue — travel agent proposed Claridge's and The Beaumont. Lara prefers Claridge's."
+    }
+  ]
+}

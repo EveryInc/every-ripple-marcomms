@@ -1,0 +1,64 @@
+{
+  "asks": [
+    {
+      "id": "ASK-041",
+      "from": "Brad (CEO)",
+      "received": "2026-04-27",
+      "summary": "Want a 1-pager on how the Stablecoin Settlement Pilot announcement maps to our 2026 enterprise narrative. Need it before the Bloomberg embargo lifts Wednesday.",
+      "linked_campaign": "Stablecoin Settlement Pilot",
+      "owner": "Kiersten",
+      "due": "2026-04-29",
+      "status": "open"
+    },
+    {
+      "id": "ASK-042",
+      "from": "Monica (CFO)",
+      "received": "2026-04-26",
+      "summary": "Board wants Q2 marketing forecast and pipeline contribution number for the Thursday board prep call. Specifically asking about APAC payback period.",
+      "linked_campaign": "APAC Corridor Expansion",
+      "owner": "Dani (Growth)",
+      "due": "2026-04-30",
+      "status": "open"
+    },
+    {
+      "id": "ASK-043",
+      "from": "Brad (CEO)",
+      "received": "2026-04-27",
+      "summary": "After the House Financial Services hearing Thursday, want a same-day external statement and an internal Slack post. Both ready to ship by 2pm ET Thursday.",
+      "linked_campaign": "House Financial Services Hearing",
+      "owner": null,
+      "due": "2026-05-02",
+      "status": "open"
+    },
+    {
+      "id": "ASK-044",
+      "from": "Anika (Board Member)",
+      "received": "2026-04-25",
+      "summary": "Asked for a competitive scan: how are Circle and Stripe positioning against us in cross-border? Wants a half-page brief, not a deck.",
+      "linked_campaign": "Built for Banks",
+      "owner": "Jordan (Brand)",
+      "due": "2026-05-05",
+      "status": "open"
+    },
+    {
+      "id": "ASK-045",
+      "from": "Sasha (Chief Legal)",
+      "received": "2026-04-27",
+      "summary": "Wants final review of WSJ talking points before Marcus does the Thursday briefing. Time-sensitive.",
+      "linked_campaign": "Stablecoin Settlement Pilot",
+      "owner": "Marcus (PR)",
+      "due": "2026-04-29",
+      "status": "open"
+    },
+    {
+      "id": "ASK-046",
+      "from": "Brad (CEO)",
+      "received": "2026-04-26",
+      "summary": "London office launch — wants a recommendation: standalone moment or fold into all-hands? Plus the talking points either way.",
+      "linked_campaign": "London Office Launch",
+      "owner": "Susan (Employee Comms)",
+      "due": "2026-04-30",
+      "status": "open"
+    }
+  ]
+}

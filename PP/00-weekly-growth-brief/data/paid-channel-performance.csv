@@ -1,0 +1,16 @@
+channel,region,spend_usd,leads,mqls,sqls,cpl_usd,weekly_spend_target_usd,vs_target_pct
+LinkedIn Ads,AMER,42500,318,142,38,134,40000,106
+LinkedIn Ads,EMEA,28000,176,71,18,159,30000,93
+LinkedIn Ads,APAC,9500,42,11,2,226,15000,63
+Google Search,AMER,31200,402,168,44,78,30000,104
+Google Search,EMEA,18400,231,89,21,80,20000,92
+Google Search,APAC,7800,98,29,5,80,10000,78
+Programmatic Display,AMER,22000,512,98,12,43,18000,122
+Programmatic Display,EMEA,11500,261,44,5,44,12000,96
+Programmatic Display,APAC,4200,89,12,1,47,5000,84
+Content Syndication,AMER,15000,184,71,16,82,15000,100
+Content Syndication,EMEA,9500,118,38,7,76,10000,95
+Content Syndication,APAC,3500,38,9,1,92,5000,70
+SEO/Organic,AMER,0,612,201,52,0,0,0
+SEO/Organic,EMEA,0,344,108,24,0,0,0
+SEO/Organic,APAC,0,128,38,7,0,0,0

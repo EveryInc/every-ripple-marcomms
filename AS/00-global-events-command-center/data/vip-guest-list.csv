@@ -1,0 +1,21 @@
+event,vip_role_firm,rsvp_status,dinner_seat,travel_status
+NYC FinServ VIP Dinner,Head of Digital Assets - Tier 1 US Bank,Confirmed,1,N/A local
+NYC FinServ VIP Dinner,CFO - Top 5 US Money Center Bank,Pending,Hold,N/A local
+NYC FinServ VIP Dinner,Treasurer - Fortune 100 Retailer,Confirmed,2,N/A local
+NYC FinServ VIP Dinner,GP - Fintech VC,Pending,Hold,N/A local
+NYC FinServ VIP Dinner,Head of Payments - Card Network,Confirmed,3,N/A local
+NYC FinServ VIP Dinner,Reporter - Top Financial Daily,Declined,N/A,N/A
+APAC Partner Dinner Tokyo,Head of FX - Japanese Megabank,Confirmed,1,Confirmed
+APAC Partner Dinner Tokyo,COO - Singapore Neobank,Confirmed,2,Confirmed
+APAC Partner Dinner Tokyo,Director of Settlements - Korean Bank,Pending,Hold,Pending
+APAC Partner Dinner Tokyo,Head of Crypto - Australian Wealth Mgr,Confirmed,3,Confirmed
+APAC Partner Dinner Tokyo,Partner - Tokyo Fintech Fund,Confirmed,4,Confirmed
+Sibos Frankfurt Sponsorship,Head of Innovation - European Tier 1 Bank,Confirmed,1,Confirmed
+Sibos Frankfurt Sponsorship,CTO - Nordic Universal Bank,Pending,Hold,Pending
+Sibos Frankfurt Sponsorship,Treasurer - Multinational Industrials,Confirmed,2,Pending
+Sibos Frankfurt Sponsorship,Head of Liquidity - Swiss Private Bank,Confirmed,3,Confirmed
+Money 20/20 Las Vegas Sponsorship,Chief Digital Officer - US Regional Bank,Confirmed,1,Pending
+Money 20/20 Las Vegas Sponsorship,SVP Payments - Global Marketplace,Pending,Hold,Pending
+Swell 2026,Central Bank Governor - LATAM,Pending,Hold,Pending
+Swell 2026,Treasurer - Major Telco,Confirmed,1,Pending
+Swell 2026,Head of Digital Assets - Tier 1 US Bank,Confirmed,2,Pending

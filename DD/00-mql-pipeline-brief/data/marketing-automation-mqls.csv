@@ -1,0 +1,26 @@
+lead_id,first_name,last_name,title,account,industry,mql_date,mql_score,source_campaign,channel,utm_source,utm_campaign
+MA-20418,Jordan,Reilly,VP Treasury,Northbrook Industries,Manufacturing,2026-04-15,82,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20419,Priya,Anand,Director Cash Management,Northbrook Industries,Manufacturing,2026-04-16,76,Cash Forecasting Whitepaper,Content Syndication,techtarget,cash-forecast-wp
+MA-20420,Marcus,Hellstrom,Treasury Analyst,Northbrook Industries,Manufacturing,2026-04-22,68,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20421,Sofia,Mendoza,Assistant Treasurer,Carlton Pacific Logistics,Transportation,2026-04-15,71,FX Risk Management Guide,Content Syndication,techtarget,fx-risk-guide
+MA-20422,Daniel,Okafor,Treasurer,Meridian Energy Partners,Energy,2026-04-17,88,Treasury Tech Summit 2026,Event,salesforce-event,treasury-summit-2026
+MA-20423,Hannah,Liebowitz,Director FP&A,Vanderhall Industries,Manufacturing,2026-04-18,64,LinkedIn - Treasury Modernization,Paid Social,linkedin,linkedin-modernization-q2
+MA-20424,Connor,Bashir,Cash Manager,Pinegrove Holdings,Financial Services,2026-04-18,72,Google - Treasury Software,Paid Search,google,gads-treasury-software
+MA-20425,Lila,Brennan,Treasury Manager,Northbrook Industries,Manufacturing,2026-04-19,79,Treasury Tech Summit 2026,Event,salesforce-event,treasury-summit-2026
+MA-20426,Vincent,Akerele,VP Finance,Hartwell Foods,Food & Bev,2026-04-19,58,LinkedIn - Treasury Modernization,Paid Social,linkedin,linkedin-modernization-q2
+MA-20427,Rachel,Stein-Park,Director Treasury Ops,Carlton Pacific Logistics,Transportation,2026-04-20,84,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20428,Oliver,Tanaka,Treasury Analyst,Quaystone Pharma,Pharma,2026-04-20,61,Cash Forecasting Whitepaper,Content Syndication,techtarget,cash-forecast-wp
+MA-20429,Whitney,Drummond,SVP Finance,Meridian Energy Partners,Energy,2026-04-21,91,Treasury Tech Summit 2026,Event,salesforce-event,treasury-summit-2026
+MA-20430,Emil,Vargas,Director Treasury,Brixton Retail Group,Retail,2026-04-21,67,FX Risk Management Guide,Content Syndication,,
+MA-20431,Sienna,Polk,Treasury Manager,Hartwell Foods,Food & Bev,2026-04-22,55,Organic - Demo Request,Organic,direct,
+MA-20432,Augustin,Reyes,Treasurer,Carlton Pacific Logistics,Transportation,2026-04-22,86,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20433,Maya,Friedl,VP Treasury,Vanderhall Industries,Manufacturing,2026-04-23,77,LinkedIn - Treasury Modernization,Paid Social,linkedin,linkedin-modernization-q2
+MA-20434,Bennett,Cho,Director Cash Mgmt,Northbrook Industries,Manufacturing,2026-04-23,81,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20435,Iris,Kowalczyk,Treasury Analyst,Pinegrove Holdings,Financial Services,2026-04-24,59,Google - Treasury Software,Paid Search,google,gads-treasury-software
+MA-20436,Trent,Halverson,Treasurer,Quaystone Pharma,Pharma,2026-04-24,73,Treasury Tech Summit 2026,Event,salesforce-event,treasury-summit-2026
+MA-20437,Camila,Ferreira,Treasury Director,Brixton Retail Group,Retail,2026-04-25,69,Cash Forecasting Whitepaper,Content Syndication,,
+MA-20438,Wesley,Onyango,VP Finance,Greyfield Auto Group,Automotive,2026-04-25,74,LinkedIn - Treasury Modernization,Paid Social,linkedin,linkedin-modernization-q2
+MA-20439,Aisha,Patel,Director Treasury Ops,Meridian Energy Partners,Energy,2026-04-26,89,ISO 20022 Readiness Webinar,Webinar,zoom,iso20022-webinar-q2
+MA-20440,Lucas,Brennan,Cash Manager,Hartwell Foods,Food & Bev,2026-04-26,52,Organic - Demo Request,Organic,direct,
+MA-20441,Noor,El-Sayed,Treasury Manager,Carlton Pacific Logistics,Transportation,2026-04-27,80,Treasury Tech Summit 2026,Event,salesforce-event,treasury-summit-2026
+MA-20442,Francis,Holloway,VP Finance,Greyfield Auto Group,Automotive,2026-04-27,63,Google - Treasury Software,Paid Search,google,gads-treasury-software

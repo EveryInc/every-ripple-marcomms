@@ -1,0 +1,115 @@
+{
+  "as_of": "2026-04-28",
+  "open_requests": [
+    {
+      "request_id": "SR-301",
+      "request": "Need a 90-second sizzle reel for institutional sales team to use in next week's prospect meetings",
+      "requester": "Travis Arthur",
+      "requester_team": "Investor Relations / Comms",
+      "asset_needed": "video",
+      "deadline": "2026-05-05",
+      "priority": "high",
+      "maps_to_project": null,
+      "notes": "Net-new ask"
+    },
+    {
+      "request_id": "SR-302",
+      "request": "Can the XRPL Institutional Launch hero video be re-cut into a 30s version for paid social?",
+      "requester": "Polina Polishchuk",
+      "requester_team": "Growth Marketing",
+      "asset_needed": "video",
+      "deadline": "2026-05-19",
+      "priority": "high",
+      "maps_to_project": "CP-101",
+      "notes": "Tied to BC-201 launch — same hero video"
+    },
+    {
+      "request_id": "SR-303",
+      "request": "APAC team wants a partner co-marketing toolkit (logos, banners, email template) before the partner spotlight launch",
+      "requester": "Stacey Ngo",
+      "requester_team": "Regional Marketing — APAC",
+      "asset_needed": "brand_kit",
+      "deadline": "2026-05-20",
+      "priority": "high",
+      "maps_to_project": null,
+      "notes": "Adjacent to BC-204 but not currently scoped in tracker"
+    },
+    {
+      "request_id": "SR-304",
+      "request": "Treasury launch — need an exec keynote deck template branded for Brad's keynote",
+      "requester": "Amanda Galindo",
+      "requester_team": "Executive Comms",
+      "asset_needed": "deck",
+      "deadline": "2026-05-15",
+      "priority": "high",
+      "maps_to_project": null,
+      "notes": "Net-new — no design owner yet"
+    },
+    {
+      "request_id": "SR-305",
+      "request": "Internal all-hands needs a 'year in brand' 2-min recap video for May 30 town hall",
+      "requester": "Rachel Struxness",
+      "requester_team": "People / Internal Comms",
+      "asset_needed": "video",
+      "deadline": "2026-05-30",
+      "priority": "medium",
+      "maps_to_project": null,
+      "notes": "Internal — could be repurposed footage"
+    },
+    {
+      "request_id": "SR-306",
+      "request": "Product wants a developer-focused tutorial series on the XRPL Content Hub",
+      "requester": "Binita Sinha",
+      "requester_team": "Product Marketing",
+      "asset_needed": "content_series",
+      "deadline": "2026-06-10",
+      "priority": "medium",
+      "maps_to_project": "CP-107",
+      "notes": "This is the unresolved scope question on the content hub"
+    },
+    {
+      "request_id": "SR-307",
+      "request": "Refresh of the customer story for the APAC bank pilot — need named version for Swell",
+      "requester": "Tessa Imbrie",
+      "requester_team": "Customer Marketing",
+      "asset_needed": "case_study",
+      "deadline": "2026-06-15",
+      "priority": "medium",
+      "maps_to_project": "CP-113",
+      "notes": "Currently Red on legal approval"
+    },
+    {
+      "request_id": "SR-308",
+      "request": "Need a swag/booth design refresh for a last-minute APAC fintech conference",
+      "requester": "Maggie Prince-Lubway",
+      "requester_team": "Field / Events",
+      "asset_needed": "event_design",
+      "deadline": "2026-05-25",
+      "priority": "low",
+      "maps_to_project": null,
+      "notes": "Conflicts with Swell stage design (CP-109) for Priya's time"
+    },
+    {
+      "request_id": "SR-309",
+      "request": "CMO wants a 1-page Q2 marketing scorecard for the board prep deck",
+      "requester": "Kiersten Hollars",
+      "requester_team": "CMO Office",
+      "asset_needed": "report",
+      "deadline": "2026-05-06",
+      "priority": "high",
+      "maps_to_project": null,
+      "notes": "Direct from Lauren's manager"
+    },
+    {
+      "request_id": "SR-310",
+      "request": "Legal wants brand guidelines refresh prioritized so they can stop the parade of one-off approvals",
+      "requester": "Andrea Schwartz",
+      "requester_team": "Legal / Comms",
+      "asset_needed": "brand_system",
+      "deadline": "2026-06-30",
+      "priority": "medium",
+      "maps_to_project": "CP-111",
+      "notes": "Currently deprioritized for Swell — Lauren has the call"
+    }
+  ]
+}

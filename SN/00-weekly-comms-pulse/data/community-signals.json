@@ -1,0 +1,115 @@
+{
+  "_note": "Synthetic XRP community / crypto-Twitter / Reddit / Discord signals from the past 7 days. All accounts and posts are fictional but reflect real archetypes (XRP army, XRPL builders, crypto-skeptic VCs, ecosystem partners).",
+  "window": "2026-04-21 to 2026-04-27",
+  "signals": [
+    {
+      "id": "sig-001",
+      "platform": "X",
+      "author_archetype": "XRP retail influencer",
+      "followers": 412000,
+      "post": "Bloomberg confirms Ripple is opening up Brazil and Mexico corridors. ODL is doing what SWIFT can't. Quietly winning.",
+      "engagement": {"likes": 18400, "reposts": 3100, "replies": 620},
+      "sentiment": "Positive",
+      "theme": "ODL expansion",
+      "linked_press": "Bloomberg ODL Brazil/Mexico"
+    },
+    {
+      "id": "sig-002",
+      "platform": "X",
+      "author_archetype": "Crypto-skeptic VC",
+      "followers": 188000,
+      "post": "Ripple's IPO chatter again. Eight years of 'soon.' Believe it when the S-1 drops.",
+      "engagement": {"likes": 4200, "reposts": 880, "replies": 1100},
+      "sentiment": "Negative",
+      "theme": "IPO speculation",
+      "linked_press": "The Information IPO piece"
+    },
+    {
+      "id": "sig-003",
+      "platform": "Reddit",
+      "subreddit": "r/Ripple",
+      "post_title": "Why is XRP lagging the rest of the market AGAIN",
+      "upvotes": 2100,
+      "comments": 480,
+      "sentiment": "Negative",
+      "theme": "XRP price frustration",
+      "linked_press": "Decrypt price-lag piece"
+    },
+    {
+      "id": "sig-004",
+      "platform": "X",
+      "author_archetype": "XRPL builder / DevRel-adjacent",
+      "followers": 28000,
+      "post": "The AMM rollout docs are still confusing for new builders. Love the protocol, the comms around it need work. @RippleX please.",
+      "engagement": {"likes": 1800, "reposts": 240, "replies": 95},
+      "sentiment": "Negative",
+      "theme": "XRPL developer experience",
+      "linked_press": "CryptoSlate AMM piece"
+    },
+    {
+      "id": "sig-005",
+      "platform": "X",
+      "author_archetype": "Stablecoin policy wonk",
+      "followers": 64000,
+      "post": "If the stablecoin bill clears Q3, RLUSD becomes one of the most strategically positioned assets in the bank-grade tier. People are sleeping on this.",
+      "engagement": {"likes": 5200, "reposts": 1400, "replies": 210},
+      "sentiment": "Positive",
+      "theme": "Regulatory clarity",
+      "linked_press": "Reuters Brad quote / WSJ stablecoins piece"
+    },
+    {
+      "id": "sig-006",
+      "platform": "Discord",
+      "server": "XRPL Builders",
+      "channel": "#general",
+      "summary": "Ongoing thread (140+ messages) where active builders are frustrated about AMM pool incentives and unclear roadmap signals from Ripple.",
+      "sentiment": "Negative",
+      "theme": "XRPL developer experience",
+      "linked_press": "CryptoSlate AMM piece"
+    },
+    {
+      "id": "sig-007",
+      "platform": "X",
+      "author_archetype": "XRP retail influencer",
+      "followers": 612000,
+      "post": "RLUSD just crossed $500M. Two years ago people said Ripple couldn't ship a stablecoin. Look at us now.",
+      "engagement": {"likes": 31000, "reposts": 6800, "replies": 1400},
+      "sentiment": "Positive",
+      "theme": "RLUSD",
+      "linked_press": "CoinDesk RLUSD milestone"
+    },
+    {
+      "id": "sig-008",
+      "platform": "X",
+      "author_archetype": "Banking-fintech analyst",
+      "followers": 44000,
+      "post": "WSJ piece on stablecoins is the clearest signal yet that this is now a banking story, not a crypto story. Ripple's positioning here is underappreciated.",
+      "engagement": {"likes": 2800, "reposts": 510, "replies": 90},
+      "sentiment": "Positive",
+      "theme": "Stablecoins / banking narrative",
+      "linked_press": "WSJ stablecoins piece"
+    },
+    {
+      "id": "sig-009",
+      "platform": "X",
+      "author_archetype": "Anti-Ripple crypto pundit",
+      "followers": 220000,
+      "post": "So Ripple is in 'talks' with two Asian banks now? Convenient leak the same week as an IPO trial balloon. Read the room.",
+      "engagement": {"likes": 6100, "reposts": 1200, "replies": 740},
+      "sentiment": "Negative",
+      "theme": "Custody / Asia leak",
+      "linked_press": "The Block custody piece + The Information IPO piece"
+    },
+    {
+      "id": "sig-010",
+      "platform": "Reddit",
+      "subreddit": "r/CryptoCurrency",
+      "post_title": "Ripple's regulatory turnaround is the most underrated story in crypto right now",
+      "upvotes": 4400,
+      "comments": 920,
+      "sentiment": "Positive",
+      "theme": "Regulatory clarity",
+      "linked_press": "Bloomberg SEC retreat piece + Fortune regulatory thaw piece"
+    }
+  ]
+}

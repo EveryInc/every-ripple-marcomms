@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-04-28",
+  "events": [
+    {
+      "name": "Treasury Leaders Roundtable NYC",
+      "date": "2026-05-14",
+      "format": "In-person dinner",
+      "audience": "Treasurer, CFO",
+      "target_registrations": 35,
+      "current_registrations": 22,
+      "deck_asset": "Treasury Leaders Roundtable Deck",
+      "deck_status": "Drafting",
+      "owner": "Jordan L.",
+      "status": "yellow",
+      "notes": "Reg pacing behind; deck in draft — tight"
+    },
+    {
+      "name": "ERP Integration Webinar (NetSuite) — May Re-run",
+      "date": "2026-05-21",
+      "format": "Webinar",
+      "audience": "Controller",
+      "target_registrations": 600,
+      "current_registrations": 487,
+      "deck_asset": "ERP Integration Deep Dive: NetSuite",
+      "deck_status": "Live",
+      "owner": "Marcus T.",
+      "status": "green",
+      "notes": "Re-promotion of Q1 winner"
+    },
+    {
+      "name": "AFP Annual",
+      "date": "2026-06-09",
+      "format": "Conference / Booth",
+      "audience": "Treasurer, CFO, Controller",
+      "target_registrations": null,
+      "current_meetings_booked": 18,
+      "meetings_target": 60,
+      "deck_asset": "AFP Annual Booth Demo Script",
+      "deck_status": "Not Started",
+      "owner": "Marcus T.",
+      "status": "yellow",
+      "notes": "Meetings pacing slow; booth demo not started — 6 wks out"
+    },
+    {
+      "name": "CFO Council Virtual Briefing",
+      "date": "2026-05-07",
+      "format": "Virtual roundtable",
+      "audience": "CFO",
+      "target_registrations": 25,
+      "current_registrations": 9,
+      "deck_asset": "CFO Briefing Deck v2",
+      "deck_status": "In Review",
+      "owner": "Priya R.",
+      "status": "red",
+      "notes": "Severely under-registered; deck blocked on legal"
+    },
+    {
+      "name": "Cash Forecasting Best Practices Workshop",
+      "date": "2026-06-18",
+      "format": "Virtual workshop",
+      "audience": "Treasurer",
+      "target_registrations": 200,
+      "current_registrations": 41,
+      "deck_asset": null,
+      "deck_status": "missing_asset",
+      "owner": "unassigned",
+      "status": "red",
+      "notes": "No deck linked, no owner — needs decision"
+    }
+  ]
+}

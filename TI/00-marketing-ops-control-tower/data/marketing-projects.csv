@@ -1,0 +1,13 @@
+project,owner,team,workstream,status,due_date,blocker,dependency,days_blocked
+Swell 2026 Pre-Event Campaign,Priya Raman,Campaigns,campaigns,At Risk,2026-05-15,Hero video assets stuck in design queue,DQ-1042 (design),7
+XRPL Developer Newsletter Q2,Marco DeLuca,Content,campaigns,On Track,2026-05-02,,,0
+Ripple Treasury Customer Story - Banco Sur,Priya Raman,Campaigns,campaigns,At Risk,2026-05-09,Awaiting customer legal sign-off,External: Banco Sur legal,11
+Brand Refresh Phase 2 Rollout,Lena Okafor,Brand,brand,On Track,2026-06-01,,,0
+APAC Regional Site Localization,Hiroshi Tanaka,Regional,regional,Blocked,2026-05-20,Translation vendor capacity,External: Lionbridge,4
+EMEA Stablecoin Webinar Series,Aoife Brennan,Regional,regional,On Track,2026-05-22,,,0
+Ripple Custody Sales Enablement Kit,Marco DeLuca,Content,campaigns,At Risk,2026-05-08,Product marketing review pending,Internal: PMM team,6
+Internal Comms Town Hall Deck,Lena Okafor,Brand,brand,On Track,2026-05-01,,,0
+RippleX Dev Conference Booth Materials,Priya Raman,Campaigns,campaigns,On Track,2026-06-10,,DQ-1051 (design),0
+Q2 Analyst Briefing Materials,Marco DeLuca,Content,campaigns,Blocked,2026-05-12,CFO review not scheduled,Internal: Finance,8
+LATAM Partner Co-Marketing Toolkit,Hiroshi Tanaka,Regional,regional,On Track,2026-05-30,,,0
+Brand Voice Guidelines v3,Lena Okafor,Brand,brand,At Risk,2026-05-16,Awaiting CMO feedback,Internal: Exec,5

@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "event": "Q2 All-Hands",
+      "date": "2026-04-30",
+      "time": "10:00 PT / 13:00 ET / 18:00 BST / 01:00 SGT (next day)",
+      "owner": "Rachel Struxness",
+      "attendees": "All employees (~920)",
+      "format": "Hybrid — SF HQ live, Zoom for remote, recording for SGT",
+      "prep_status": "on track",
+      "open_items": ["Final Brad script by 4/29 EOD", "CFO intro slide", "Live Q&A moderation plan"]
+    },
+    {
+      "event": "London Office Town Hall",
+      "date": "2026-05-07",
+      "time": "15:00 BST",
+      "owner": "Monica Long + Andrea Schwartz",
+      "attendees": "London office (~140) + EMEA remote (~60)",
+      "format": "In-person + Zoom",
+      "prep_status": "behind",
+      "open_items": ["Agenda not finalized", "EMEA restructuring talking points pending HR + legal", "No FAQ doc prepped for managers"]
+    },
+    {
+      "event": "Singapore APAC Town Hall",
+      "date": "2026-05-08",
+      "time": "16:00 SGT",
+      "owner": "Eric van Miltenburg + Polina Polishchuk",
+      "attendees": "Singapore office (~85) + APAC remote (~40)",
+      "format": "In-person + Zoom",
+      "prep_status": "on track",
+      "open_items": ["Confirm Eric's travel", "APAC expansion deck v2"]
+    },
+    {
+      "event": "Engineering All-Hands",
+      "date": "2026-05-14",
+      "time": "10:00 PT",
+      "owner": "CTO office + Tessa Imbrie",
+      "attendees": "Engineering org (~340)",
+      "format": "Zoom",
+      "prep_status": "on track",
+      "open_items": ["XRPL grants program detail slide", "Platform migration honest update"]
+    },
+    {
+      "event": "NYC Office Quarterly Mixer",
+      "date": "2026-05-09",
+      "time": "17:30 ET",
+      "owner": "Andrea Schwartz",
+      "attendees": "NYC office (~210)",
+      "format": "In-person",
+      "prep_status": "on track",
+      "open_items": ["Catering confirmed", "Brad remote drop-in scheduled"]
+    },
+    {
+      "event": "New Hire Orientation Cohort",
+      "date": "2026-05-05",
+      "time": "09:00 PT",
+      "owner": "Lauren Vroom",
+      "attendees": "May new hires (~22)",
+      "format": "Hybrid",
+      "prep_status": "behind",
+      "open_items": ["Updated company narrative deck (last refresh Q1)", "CFO mention pending announcement"]
+    }
+  ]
+}
